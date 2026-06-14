@@ -1,0 +1,19 @@
+# Never commit real identity documents, extracted data, or passwords.
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.json
+passwords*.txt
+secrets*
+
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# But DO keep the public UIDAI certificates (they are public keys, safe to ship)
+!uidai_certs/*.cer
